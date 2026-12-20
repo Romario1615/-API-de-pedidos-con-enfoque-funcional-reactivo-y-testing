@@ -1,8 +1,8 @@
 package ec.edu.espe.pedidos.controller;
 
 import ec.edu.espe.pedidos.model.Pedido;
-import java.util.List;
 import ec.edu.espe.pedidos.service.PedidoService;
+import java.util.List;
 import org.springframework.http.MediaType;
 import org.springframework.http.codec.ServerSentEvent;
 import org.springframework.web.bind.annotation.GetMapping;
